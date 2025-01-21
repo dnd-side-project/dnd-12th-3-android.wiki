@@ -153,3 +153,20 @@ fun SampleScreen(
 ```
 <br>
 
+# Git
+> Git Flow 사용. 브랜치는 5개 사용(main, develop, feature, hotfix, release)
+
+## 브랜치 네이밍
+- feature: feature/login
+- release: release/1.0.0
+- hotfix: hotfix/1.0.0 
+
+## 커밋 메시지 컨벤션
+- `브랜치`: 메시지 내용 (이슈 번호 or jira 티켓 아이디)
+- ex) feat: 로그인 기능 구현 (#1)
+
+## 기타 주의 사항
+- feature 개발 후 Merge 전에 Develop으로 Rebase한 다음에 머지 진행.
+- Merge할 때, Fast-Forward 되지 않게 신경쓰기
+- PR 올리기 전에는 feauter를 rebase한 다음에 PR 올리기
+- PR은 다른 개발자에게 검토 받은 후 Merge
